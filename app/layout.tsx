@@ -1,3 +1,5 @@
+//app/layout.tsx
+
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
@@ -34,15 +36,19 @@ export default function RootLayout({
               Newsletter
             </Link>
             <nav className="flex items-center gap-4 text-sm">
-              <Link href="/posts" className="hover:underline">Posts</Link>
-              <Link href="/posts/new" className="hover:underline">New</Link>
-              <Link href="/subscribe" className="hover:underline">Subscribe</Link>
+              <Link href="/posts" className="hover:underline">
+                Posts
+              </Link>
+              <Link href="/posts/new" className="hover:underline">
+                New
+              </Link>
+              <Link href="/subscribe" className="hover:underline">
+                Subscribe
+              </Link>
             </nav>
           </div>
         </header>
-        <main className="max-w-3xl mx-auto px-6 py-6">
-          {children}
-        </main>
+        <main className="max-w-3xl mx-auto px-6 py-6">{children}</main>
       </body>
     </html>
   );

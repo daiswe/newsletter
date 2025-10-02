@@ -1,3 +1,5 @@
+//app/posts/page.tsx
+
 import Link from "next/link";
 import axios from "axios";
 

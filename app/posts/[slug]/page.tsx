@@ -1,4 +1,7 @@
+//app/posts/[slug]/page.tsx
+
 import axios from "axios";
+import Link from "next/link";
 
 export default async function PostPage({
   params,

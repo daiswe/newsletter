@@ -1,4 +1,5 @@
 // app/api/posts/route.ts
+
 import { prisma } from "@/lib/prisma";
 import { render } from "@/lib/markdown";
 import { NextResponse } from "next/server";

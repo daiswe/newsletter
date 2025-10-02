@@ -1,4 +1,5 @@
 // app/api/subscribe/route.ts
+
 import { prisma } from "@/lib/prisma";
 import { NextResponse } from "next/server";
 import { GmailEmail } from "@/lib/email/GmailEmail"; // use Gmail SMTP class
